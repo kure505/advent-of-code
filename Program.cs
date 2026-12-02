@@ -1,0 +1,12 @@
+﻿using AOC2026.Days;
+
+// day01
+string inputStr = File.ReadAllText("Inputs/day01.txt");
+
+Console.WriteLine(Day01.SolveProblem(inputStr)); // both problems at once
+
+// day02
+inputStr = File.ReadAllText("Inputs/day02.txt");
+
+Console.WriteLine(Day02.SolveProblem01(inputStr));
+Console.WriteLine(Day02.SolveProblem02(inputStr));

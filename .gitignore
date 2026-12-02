@@ -1,0 +1,16 @@
+# .NET build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# VS Code workspace settings
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+
+# Advent of code inputs
+Inputs/
