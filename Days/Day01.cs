@@ -37,7 +37,7 @@ public class Day01
 
     public static (int, int) SolveProblem(string inputStr)
     {
-        string[] lines = inputStr.Split("\n");
+        string[] lines = inputStr.Split('\n');
 
         Dictionary<string, int> countDict = new Dictionary<string, int>();
 

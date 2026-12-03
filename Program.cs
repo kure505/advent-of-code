@@ -10,3 +10,9 @@ inputStr = File.ReadAllText("Inputs/day02.txt");
 
 Console.WriteLine(Day02.SolveProblem01(inputStr));
 Console.WriteLine(Day02.SolveProblem02(inputStr));
+
+// day03
+inputStr = File.ReadAllText("Inputs/day03.txt");
+
+Console.WriteLine(Day03.SolveProblem01(inputStr));
+Console.WriteLine(Day03.SolveProblem02(inputStr));
