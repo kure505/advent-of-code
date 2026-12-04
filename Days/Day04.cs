@@ -1,6 +1,5 @@
-using System.Drawing;
-
 namespace AOC2026.Days;
+
 
 public class Day04
 {
