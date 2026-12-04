@@ -1,17 +1,17 @@
 namespace AOC2026.Days;
 
-enum Color
-{
-    Red,
-    Orange,
-    Yellow,
-    Green,
-    Blue,
-    Violet
-}
-
 public class Day02
 {
+    enum Color
+    {
+        Red,
+        Orange,
+        Yellow,
+        Green,
+        Blue,
+        Violet
+    }
+
     internal class ColorSorter : IComparer<char>
     {
         public int Compare(char clrChar1, char clrChar2)
