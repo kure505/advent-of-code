@@ -2,20 +2,11 @@ namespace AOC2026.Days;
 
 public class Day05
 {
-    private static int AButton(int parameter, int val)
-    {
-        return val * 10 + parameter;
-    }
+    private static int AButton(int parameter, int val) => val * 10 + parameter;
 
-    private static int TimesAButton(int parameter, int val)
-    {
-        return val * parameter;
-    }
+    private static int TimesAButton(int parameter, int val) => val * parameter;
 
-    private static int DivAButton(int parameter, int val)
-    {
-        return val / parameter;
-    }
+    private static int DivAButton(int parameter, int val) => val / parameter;
 
     private static int AtoBButton(int from, int to, int val)
     {
@@ -62,10 +53,7 @@ public class Day05
         return newVal;
     }
 
-    private static int BkspButton(int val)
-    {
-        return val / 10;
-    }
+    private static int BkspButton(int val) => val / 10;
 
     private static Func<int, int> PartialApp(Func<int, int , int> f, int parA) => x => f(parA, x);
 
