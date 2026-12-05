@@ -22,3 +22,9 @@ inputStr = File.ReadAllText("Inputs/day04.txt");
 
 Console.WriteLine(Day04.SolveProblem01(inputStr));
 Console.WriteLine(Day04.SolveProblem02(inputStr));
+
+// day05
+inputStr = File.ReadAllText("Inputs/day05.txt");
+
+Console.WriteLine(Day05.SolveProblem01(inputStr));
+Console.WriteLine(Day05.SolveProblem02(inputStr));

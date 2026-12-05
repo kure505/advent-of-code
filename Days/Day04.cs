@@ -1,6 +1,5 @@
 namespace AOC2026.Days;
 
-
 public class Day04
 {
     private static bool CheckSame(string bcode, int len, int pos)
