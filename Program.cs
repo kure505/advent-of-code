@@ -2,7 +2,7 @@
 
 // day01
 string inputStr = File.ReadAllText("Inputs/day01.txt");
-
+/*
 Console.WriteLine(Day01.SolveProblem(inputStr)); // both problems at once
 
 // day02
@@ -28,3 +28,8 @@ inputStr = File.ReadAllText("Inputs/day05.txt");
 
 Console.WriteLine(Day05.SolveProblem01(inputStr));
 Console.WriteLine(Day05.SolveProblem02(inputStr));
+*/
+// day06
+inputStr = File.ReadAllText("Inputs/day06.txt");
+
+Console.WriteLine(Day06.SolveProblem01(inputStr));
