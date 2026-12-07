@@ -1,5 +1,3 @@
-using System.Reflection.Metadata.Ecma335;
-
 namespace AOC2026.Days;
 
 public class Day07
@@ -58,20 +56,4 @@ public class Day07
 
         return EvalVarRec("SHOVEL", instructions);
     }
-
-    public static (int, int) SolveProblem02(string inputStr)
-    {
-        string[] instructions = inputStr.Split('\n');
-        Dictionary<string, (int, int)> varValues = [];
-
-        while (!varValues.ContainsKey("X"))
-        {
-            // do something
-        }
-    }
-
-    // (x1 + x2) / 2 = x3
-    // x1 + x2 = 2 * x3
-    // x1 = 2 * x3 - x2
-    // x2 = 2 * x3 - x1
 }
