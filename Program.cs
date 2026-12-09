@@ -44,3 +44,8 @@ Console.WriteLine(Day07.SolveProblem01(inputStr));
 inputStr = File.ReadAllText("Inputs/day08.txt");
 
 Console.WriteLine(Day08.SolveProblem01(inputStr));
+
+// day09
+inputStr = File.ReadAllText("Inputs/day09.txt");
+
+Console.WriteLine(Day09.SolveProblem01(inputStr));
